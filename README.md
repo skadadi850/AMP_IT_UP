@@ -5,6 +5,7 @@ Submission to the [AMP Challenge](https://szczurek-lab.github.io/amp-challenge-w
 (NeurIPS 2026 Competition Track). The implementation is the `ampx` package.
 
 **Top Selected Winner of AMP Challenge**
+
 **Invited Speaker @ NeurIPS 2027**
 
 ## Abstract
